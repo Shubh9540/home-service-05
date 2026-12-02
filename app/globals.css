@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* LeakGuard Waterproofing — Deep Navy Blue, Warm Gold Yellow & Crisp White */
+  --color-primary: #092b54;
+  --color-primary-dark: #061e3c;
+  --color-primary-deep: #04152b;
+  --color-primary-hover: #0e3a6e;
+  --color-primary-soft: #eef4fb;
+
+  /* Brand Warm Gold Yellow Accent */
+  --color-accent: #f5b81d;
+
+  /* Typography Colors */
+  --color-heading: #0b2239;
+  --color-text: #4a5568;
+  --color-text-muted: #64748b;
+
+  /* Crisp White & Soft Surfaces */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #f4f7fb;
+  --color-card: #ffffff;
+  --color-border: #e2e8f0;
+  --color-shadow: rgba(6, 30, 60, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 96px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, system-ui, sans-serif);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.font-display-title {
+  font-family: var(--font-display-site, Georgia, serif);
+}
+
+@keyframes seal-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-seal-spin {
+  transform-origin: 80px 80px;
+  animation: seal-spin 16s linear infinite;
+}

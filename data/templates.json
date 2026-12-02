@@ -1,0 +1,431 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    },
+    "Footer": {
+      "logo": "/main logo/logo.webp",
+      "logoAlt": "LeakGuard — Complete Waterproofing Solutions",
+      "description": "LeakGuard provides trusted waterproofing solutions designed to protect your home, roof, and property from leaks and water damage.",
+      "followUsLabel": "Follow Us",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-services",
+          "label": "Our Services",
+          "href": "/#services"
+        },
+        {
+          "id": "fl-why",
+          "label": "Why Choose Us",
+          "href": "/#why-choose-us"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-faqs",
+          "label": "FAQs",
+          "href": "/#faqs"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Contact Us",
+          "href": "/#contact"
+        }
+      ],
+      "contactTitle": "Contact",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "addressTitle": "Address",
+      "address": "123 Main St, New York, NY, USA",
+      "socialLinks": [
+        {
+          "id": "f-social-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "f-social-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "f-social-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        },
+        {
+          "id": "f-social-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        }
+      ],
+      "copyrightPrefix": "© 2026",
+      "copyrightBrand": "LeakGuard.",
+      "copyrightSuffix": "All Rights Reserved.",
+      "poweredByPrefix": "Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "HomeServiceLeakguard": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "HomeServiceLeakguardHeader2": {
+              "logo": "/main logo/logo.webp",
+              "logoAlt": "LeakGuard — Complete Waterproofing Solutions",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-services",
+                  "label": "Our Services",
+                  "href": "/#services"
+                },
+                {
+                  "id": "nav-why",
+                  "label": "Why Choose Us",
+                  "href": "/#why-choose-us"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Testimonials",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-faqs",
+                  "label": "FAQs",
+                  "href": "/#faqs"
+                }
+              ],
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "HomeServiceLeakguardHero2": {
+              "badgeText": "Professional Waterproofing Services",
+              "titleLine1": "Complete",
+              "titleLine2Accent": "Waterproofing",
+              "titleLine3": "Solutions",
+              "description": "Protect your home, building, and commercial spaces from leaks, dampness, and water damage with our reliable waterproofing services.",
+              "image": "/hero/leakguard-hero-roofer.webp",
+              "imageAlt": "Professional waterproofing technician applying protective roof coating on a flat terrace",
+              "sealTopText": "LEAK-FREE HOMES",
+              "sealBottomText": "DURABLE PROTECTION"
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "HomeServiceLeakguardAboutUs2": {
+              "eyebrow": "About Us",
+              "titlePrefix": "Reliable Waterproofing,",
+              "titleAccent": "Built to Protect",
+              "description": "At LeakGuard, we specialize in professional waterproofing solutions for residential, commercial, and industrial properties. With a focus on quality materials, expert workmanship, and long-lasting protection, we help you keep your spaces safe, dry, and durable for years to come.",
+              "image": "/about/leakguard-about-sealant.webp",
+              "imageAlt": "Certified waterproofing technician applying sealant membrane on a concrete terrace",
+              "stats": [
+                {
+                  "id": "stat-exp",
+                  "value": "10+",
+                  "label": "Years of Experience"
+                },
+                {
+                  "id": "stat-proj",
+                  "value": "500+",
+                  "label": "Projects Completed"
+                },
+                {
+                  "id": "stat-rating",
+                  "value": "4.9",
+                  "label": "Customer Rating"
+                },
+                {
+                  "id": "stat-sat",
+                  "value": "100%",
+                  "label": "Satisfaction Guaranteed"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "HomeServiceLeakguardServices2": {
+              "titlePrefix": "Our",
+              "titleAccent": "Services",
+              "description": "Comprehensive waterproofing solutions to prevent leaks, stop water damage, and protect the life of your property.",
+              "items": [
+                {
+                  "id": "srv-terrace",
+                  "number": "01",
+                  "title": "Terrace Waterproofing",
+                  "description": "Protects your terrace from leaks, seepage, and weather damage.",
+                  "image": "/services/leakguard-terrace-coating.webp",
+                  "imageAlt": "Technician rolling protective waterproofing coating on a concrete terrace"
+                },
+                {
+                  "id": "srv-basement",
+                  "number": "02",
+                  "title": "Basement Waterproofing",
+                  "description": "Keeps your basement dry, safe, and free from moisture.",
+                  "image": "/services/leakguard-basement-seal.webp",
+                  "imageAlt": "Basement wall sealed with dark waterproof membrane"
+                },
+                {
+                  "id": "srv-bathroom",
+                  "number": "03",
+                  "title": "Bathroom Waterproofing",
+                  "description": "Prevents water leakage and dampness in bathrooms.",
+                  "image": "/services/leakguard-bathroom-tile.webp",
+                  "imageAlt": "Modern tiled bathroom with waterproofed walk-in glass shower"
+                },
+                {
+                  "id": "srv-exterior",
+                  "number": "04",
+                  "title": "Exterior Wall Waterproofing",
+                  "description": "Shields outer walls from rain penetration, cracks, and moisture.",
+                  "image": "/services/leakguard-exterior-wall.webp",
+                  "imageAlt": "Applying thick elastomeric waterproof coating to an exterior wall"
+                },
+                {
+                  "id": "srv-tank",
+                  "number": "05",
+                  "title": "Water Tank Waterproofing",
+                  "description": "Ensures a leak-proof and hygienic water storage solution.",
+                  "image": "/services/leakguard-water-tank.webp",
+                  "imageAlt": "Clean waterproofed underground water storage tank"
+                },
+                {
+                  "id": "srv-parking",
+                  "number": "06",
+                  "title": "Slab & Parking Waterproofing",
+                  "description": "Delivers durable, water-resistant protection for slabs and parking areas.",
+                  "image": "/services/leakguard-parking-slab.webp",
+                  "imageAlt": "Modern indoor parking garage with waterproof epoxy slab coating"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "HomeServiceLeakguardWhyChooseUs2": {
+              "eyebrow": "Why Choose Us",
+              "titleLine1": "Why Choose Our",
+              "titleAccent": "Waterproofing Solutions?",
+              "description": "We deliver long-lasting waterproofing solutions backed by quality materials, skilled experts, and reliable service.",
+              "image": "/why-choose-us/leakguard-modern-home.webp",
+              "imageAlt": "Modern suburban home protected with durable roof and exterior waterproofing",
+              "items": [
+                {
+                  "id": "why-team",
+                  "icon": "team",
+                  "title": "Expert Team",
+                  "description": "Skilled professionals with years of hands-on waterproofing experience."
+                },
+                {
+                  "id": "why-materials",
+                  "icon": "materials",
+                  "title": "Quality Materials",
+                  "description": "We use tested, durable, and long-lasting waterproofing materials."
+                },
+                {
+                  "id": "why-reliability",
+                  "icon": "reliability",
+                  "title": "Proven Reliability",
+                  "description": "Our solutions are designed to deliver lasting protection against leaks."
+                },
+                {
+                  "id": "why-protection",
+                  "icon": "protection",
+                  "title": "Complete Protection",
+                  "description": "Comprehensive coverage for roofs, walls, basements, and more."
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "HomeServiceLeakguardTestimonials2": {
+              "eyebrow": "Testimonials",
+              "titlePrefix": "What Our",
+              "titleAccent": "Clients Say",
+              "description": "Read how our satisfied customers describe their experience with our waterproofing services.",
+              "sideHeading": "What People's Say About Our Work",
+              "sideDescription": "We focus on delivering reliable waterproofing solutions that protect properties and give our clients long-term peace of mind.",
+              "prevLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "items": [
+                {
+                  "id": "test-rahul",
+                  "name": "Rahul Sharma",
+                  "role": "Homeowner",
+                  "quote": "\"Excellent waterproofing service! The team was professional, on time, and solved our roof leakage issue. Highly recommended.\"",
+                  "rating": 5,
+                  "avatar": "/testimonials/leakguard-client-rahul.webp",
+                  "avatarAlt": "Portrait of Rahul Sharma, satisfied homeowner"
+                },
+                {
+                  "id": "test-priya",
+                  "name": "Priya Mehta",
+                  "role": "Property Manager",
+                  "quote": "\"Their team inspected our roof and fixed the issue quickly with quality materials. Very satisfied with their service and clean work.\"",
+                  "rating": 5,
+                  "avatar": "/testimonials/leakguard-client-priya.webp",
+                  "avatarAlt": "Portrait of Priya Mehta, property manager"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "HomeServiceLeakguardFaq2": {
+              "eyebrow": "FAQs",
+              "titlePrefix": "Questions Homeowners",
+              "titleAccent": "Ask First",
+              "description": "Find quick answers to common questions about our waterproofing services.",
+              "image": "/faq/leakguard-roof-specialist.webp",
+              "imageAlt": "LeakGuard roofing and waterproofing specialist inspecting roof shingles",
+              "ctaTitle": "Still have questions?",
+              "ctaDescription": "Get in touch with us for quick and reliable support.",
+              "ctaPhone": "+1 00000 00000",
+              "ctaHref": "tel:+10000000000",
+              "items": [
+                {
+                  "id": "faq-duration",
+                  "question": "How long does waterproofing last?",
+                  "answer": "Our waterproofing solutions are long-lasting, typically 5-10 years or more depending on the method used, area, and maintenance."
+                },
+                {
+                  "id": "faq-areas",
+                  "question": "Which areas can be waterproofed?",
+                  "answer": "We waterproof terraces, roofs, basements, bathrooms, exterior walls, water tanks, balconies, and parking slabs for residential and commercial buildings."
+                },
+                {
+                  "id": "faq-cost",
+                  "question": "How much does waterproofing cost?",
+                  "answer": "Cost depends on the area size, surface condition, and treatment type. We provide a thorough site inspection and transparent upfront estimate."
+                },
+                {
+                  "id": "faq-time",
+                  "question": "How long does the process take?",
+                  "answer": "Most residential waterproofing projects are completed within 1 to 3 days depending on surface preparation, coating layers, and curing time."
+                },
+                {
+                  "id": "faq-warranty",
+                  "question": "Is there a warranty on your work?",
+                  "answer": "Yes, we provide a comprehensive service warranty ranging from 5 to 10 years depending on the waterproofing system applied."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "HomeServiceLeakguardContact2": {
+              "eyebrow": "CONTACT US",
+              "titlePrefix": "Let's Get Your Roof",
+              "titleAccent": "Sorted.",
+              "description": "Have a leak, dampness, or roof issue? Get in touch with us today for expert waterproofing solutions and reliable service.",
+              "phoneLabel": "Call Us 24/7",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email Us",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "officeLabel": "Our Office",
+              "officeAddress": "123 Main St, New York, NY, USA",
+              "formBadge": "Request a Quote Today",
+              "formTitlePrefix": "Send Us a",
+              "formTitleAccent": "Message",
+              "formSubtitle": "Tell us about your waterproofing needs and we'll get back to you promptly.",
+              "nameLabel": "Name *",
+              "namePlaceholder": "Enter your name",
+              "emailInputLabel": "Email *",
+              "emailPlaceholder": "Enter your email",
+              "messageLabel": "How can we help? *",
+              "messagePlaceholder": "Tell us briefly about your project...",
+              "submitLabel": "Send Message",
+              "privacyNote": "We value your privacy and keep your details secure.",
+              "successTitle": "Message Received!",
+              "successMessage": "Thank you for contacting LeakGuard. Our waterproofing specialist will get back to you shortly.",
+              "resetLabel": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "HomeServiceLeakguardHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "HomeServiceLeakguardAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "HomeServiceLeakguardServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "HomeServiceLeakguardWhyChooseUs2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "HomeServiceLeakguardTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "HomeServiceLeakguardFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "HomeServiceLeakguardContact2"
+        }
+      ]
+    }
+  }
+}
